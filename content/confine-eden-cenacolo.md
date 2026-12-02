@@ -22,6 +22,28 @@ Pietro dice a Gesù che non gli laverà mai i piedi. La risposta di Gesù rende 
 
 In questa lettura catechetica, il Cenacolo porta la domanda sul confine dentro una relazione. All’Eden l’uomo allunga la mano verso il frutto. Nel Cenacolo Pietro può avere parte con Gesù lasciando che sia lui a chinarsi e a lavargli i piedi.
 
+## Giuda attraversa la soglia
+
+Gesù porge il boccone a Giuda. Giuda lo prende ed esce subito. Giovanni aggiunge «Ed era notte» (Gv 13,26-30). Solo dopo la sua uscita Gesù consegna ai discepoli il comandamento nuovo, quello di amarsi come lui li ha amati (Gv 13,31-35). Giuda ha ricevuto il boccone. Quando Gesù pronuncia il comandamento, Giuda è già fuori.
+
+Possiamo leggere quell’uscita come un confine oltrepassato. All’Eden, dopo aver preso il frutto, l’uomo viene mandato fuori. Al Cenacolo è Giuda a uscire, dopo aver ricevuto il boccone dalle mani di Gesù. La sua uscita precede le parole che affidano a chi rimane un modo di stare insieme.
+
+## Rimanere in me
+
+Che cosa significa restare, dopo che Giuda è uscito? Gesù lo dice con l’immagine della vite e dei tralci: «Rimanete in me e io in voi» (Gv 15,4). Collega questo rimanere al fatto che le sue parole rimangano in noi (Gv 15,7). Osservare i suoi comandamenti è il modo concreto di rimanere nel suo amore (Gv 15,9-10). Poco prima ha promesso che il Padre e lui prenderanno dimora presso chi lo ama e osserva la sua parola (Gv 14,23).
+
+Il limite, qui, prende la forma di un invito: rimani in me, custodisci la mia parola. E Gesù ha già detto a chi è rimasto a tavola come vivere questo legame: amatevi gli uni gli altri come io vi ho amati (Gv 13,34).
+
+## Scavare a fondo
+
+A chi somiglia chi custodisce la parola anche quando ancora la comprende solo in parte? Nel Vangelo di Luca, Gesù parla di chi viene a lui, ascolta le sue parole e le mette in pratica. Lo paragona a un uomo che, costruendo una casa, scava molto in profondità e pone le fondamenta sulla roccia. Quando arriva la piena, la casa regge (Lc 6,46-49). Custodire la parola può voler dire cominciare a viverla per quanto oggi riusciamo a comprenderla.
+
+Francesco ascolta a San Damiano l’invito del Crocifisso a riparare la sua casa. Si mette a fare il muratore. Ripara San Damiano e poi lavora a San Pietro e alla Porziuncola. Più tardi, nel racconto della tradizione francescana, Innocenzo III sogna Francesco che sostiene con le spalle la basilica del Laterano sul punto di crollare.
+
+Se leggo questa storia oggi, secoli dopo, è il sogno del successore di Pietro a spiegarmi più a fondo la parola di San Damiano. Prima vedo Francesco che ripara le chiese con le sue mani. Poi vedo, nel sogno, lo stesso Francesco che regge il Laterano. È lì che la parola «ripara la mia casa» acquista per me il suo senso più pieno.
+
+Kiko Argüello fa risalire all’8 dicembre 1959, festa dell’Immacolata, l’ispirazione di fare comunità cristiane come la Sacra Famiglia di Nazaret. Le comunità del Cammino ancora non esistevano. Quella parola precede di anni la sua forma concreta. A Palomeras Altas, nell’incontro con i poveri e nel lavoro con Carmen Hernández, comincia a vedersi che cosa potesse significare. Quell’ispirazione diventerà un asse portante del suo cammino.
+
 **Quale limite mi aiuta a custodire la parola ricevuta, e quale mi impedisce di lasciarmi raggiungere?**
 
 - [Genesi 2 · CEI 2008](https://www.bibbiaedu.it/CEI2008/at/Gen/2/)
@@ -30,5 +52,12 @@ In questa lettura catechetica, il Cenacolo porta la domanda sul confine dentro u
 - [Avot de-Rabbi Natan 1 · Sefaria](https://www.sefaria.org/Avot_DeRabbi_Natan.1?lang=en)
 - [Esodo 19 · CEI 2008](https://www.bibbiaedu.it/CEI2008/at/Es/19/)
 - [Giovanni 13 · CEI 2008](https://www.bibbiaedu.it/CEI2008/nt/Gv/13/)
+- [Giovanni 14 · CEI 2008](https://www.bibbiaedu.it/CEI2008/nt/Gv/14/)
+- [Giovanni 15 · CEI 2008](https://www.bibbiaedu.it/CEI2008/nt/Gv/15/)
+- [Luca 6,46-49 · CEI 2008](https://www.bibbiaedu.it/CEI2008/nt/Lc/6/)
+- [Benedetto XVI, udienza su san Francesco del 27 gennaio 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/01/27/0056/00120.html)
+- [Le chiese riparate da Francesco · Ministero della Cultura](https://sabu.cultura.gov.it/fileadmin/user_upload/Francesco_d_Assisi_nel_DOCUFILM.pdf#page=9)
+- [Gli inizi del Cammino Neocatecumenale](https://neocatechumenaleiter.org/it/storia/inizi-del-cammino/)
+- [Kiko Argüello, Anotaciones (1988–2014) · Biblioteca de Autores Cristianos](https://bac-editorial.es/normal/1496-anotaciones-1988-2014.html)
 
 [[confine-sacro|Il recinto e il confine sacro]] · [[accettare-il-confine|Cosa accade a chi accetta il confine e chi non lo accetta]] · [[la-bellezza-di-un-popolo|La bellezza di un popolo]]

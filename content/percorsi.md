@@ -8,3 +8,5 @@ title: Percorsi
 3. [[timore|Dalla paura al timore di Dio]]
 
 Consulta le [[fonti|fonti]] o torna all’[[index|indice]].
+
+Esplora i collegamenti nella [[mappa|Mappa del Sinai]].

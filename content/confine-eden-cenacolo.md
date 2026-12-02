@@ -4,17 +4,21 @@ title: Il confine dall’Eden al Cenacolo
 
 ## Eden. Due alberi, due limiti
 
+Dio pone l’uomo nel giardino perché lo coltivi e lo custodisca (Gen 2,15). Adamo ed Eva vivono in un giardino che hanno ricevuto. Il limite sul frutto fa parte della parola affidata alla loro custodia.
+
 Nel giardino ci sono l’albero della vita e l’albero della conoscenza del bene e del male. Dio dice all’uomo che può mangiare di tutti gli alberi, con una sola eccezione: il frutto dell’albero della conoscenza (Gen 2,9.16-17).
 
 Quando risponde al serpente, Eva aggiunge alle parole sul mangiare anche «non lo dovete toccare» (Gen 3,3). Qui compare quello che possiamo chiamare un recinto immaginato attorno all’albero. Genesi riporta le parole di Eva e lascia aperta la loro origine. Una lettura rabbinica, in Avot de-Rabbi Natan 1, attribuisce l’aggiunta ad Adamo, che avrebbe trasmesso a Eva il comando con una precauzione in più.
 
-Eva prende il frutto e ne mangia. Lo dà anche ad Adamo, che ne mangia a sua volta (Gen 3,6). Il limite oltrepassato riguardava l’albero della conoscenza. Dopo l’uscita dal giardino, il confine si trova davanti all’altro albero. I cherubini e la fiamma della spada custodiscono la via all’albero della vita (Gen 3,22-24).
+Eva prende il frutto e ne mangia. Lo dà anche ad Adamo, che ne mangia a sua volta (Gen 3,6). Il limite oltrepassato riguardava l’albero della conoscenza. Dopo l’uscita dal giardino, il confine si trova davanti all’altro albero. I cherubini e la fiamma della spada custodiscono la via all’albero della vita (Gen 3,22-24). All’inizio l’uomo è chiamato a custodire il giardino. Alla fine sono i cherubini a custodire una via che per lui è ormai chiusa.
 
 ## Il recinto della Torah e il monte
 
 Pirkei Avot 1,1 invita a fare un recinto attorno alla Torah. Nella tradizione rabbinica, il recinto è una precauzione che aiuta a custodire il comandamento. Accostato al racconto dell’Eden, questo detto apre una domanda: quando una regola ricevuta dalla tradizione mi aiuta a custodire la parola, e quando finisco per attribuire alla parola anche una precauzione aggiunta da noi?
 
-Al Sinai il limite attorno al monte è invece disposto dal Signore. Mosè conduce il popolo fino alle falde e Dio scende sul monte. Il confine dà una forma all’incontro (Es 19,12.17-20).
+Al Sinai, Dio chiede al popolo di ascoltare la sua voce e custodire la sua alleanza (Es 19,5). Il Signore dispone anche il limite attorno al monte. Mosè conduce il popolo fino alle falde e Dio scende sul monte. Il confine dà una forma all’incontro (Es 19,12.17-20).
+
+Custodire l’alleanza è anche imparare a camminare. Il salmista prega: «Fammi conoscere, Signore, le tue vie, insegnami i tuoi sentieri» (Sal 25,4). Più avanti chiama quei sentieri «amore e fedeltà» per chi custodisce l’alleanza e i precetti del Signore (Sal 25,10). L’osservanza prende forma nei passi che facciamo, mentre ancora chiediamo a Dio di insegnarci la via.
 
 ## Il Cenacolo. Lasciarsi lavare
 
@@ -30,9 +34,13 @@ Possiamo leggere quell’uscita come un confine oltrepassato. All’Eden, dopo a
 
 ## Rimanere in me
 
-Che cosa significa restare, dopo che Giuda è uscito? Gesù lo dice con l’immagine della vite e dei tralci: «Rimanete in me e io in voi» (Gv 15,4). Collega questo rimanere al fatto che le sue parole rimangano in noi (Gv 15,7). Osservare i suoi comandamenti è il modo concreto di rimanere nel suo amore (Gv 15,9-10). Poco prima ha promesso che il Padre e lui prenderanno dimora presso chi lo ama e osserva la sua parola (Gv 14,23).
+Che cosa significa restare, dopo che Giuda è uscito? Gesù lo dice con l’immagine della vite e dei tralci: «Rimanete in me e io in voi» (Gv 15,4). Collega questo rimanere al fatto che le sue parole rimangano in noi (Gv 15,7). Osservare i suoi comandamenti è il modo concreto di rimanere nel suo amore (Gv 15,9-10). Custodire la parola vuol dire tenerla con sé e darle seguito, anche quando il suo senso si chiarisce solo col tempo. Poco prima ha promesso che il Padre e lui prenderanno dimora presso chi lo ama e osserva la sua parola (Gv 14,23).
 
 Il limite, qui, prende la forma di un invito: rimani in me, custodisci la mia parola. E Gesù ha già detto a chi è rimasto a tavola come vivere questo legame: amatevi gli uni gli altri come io vi ho amati (Gv 13,34).
+
+## Custodire per comprendere
+
+«Le parole divine crescono con chi le legge», scrive Gregorio Magno nelle Omelie su Ezechiele (I, 7, 8). Posso custodire una parola prima di averla capita fino in fondo. Comincio a metterla in pratica per quel che ne comprendo oggi. Se torno a leggerla dopo aver fatto qualche passo, può parlarmi anche di ciò che nel frattempo ho vissuto.
 
 ## Scavare a fondo
 
@@ -51,9 +59,11 @@ Kiko Argüello fa risalire all’8 dicembre 1959, festa dell’Immacolata, l’i
 - [Pirkei Avot 1,1 · Sefaria](https://www.sefaria.org/Pirkei_Avot.1.1?lang2=en&with=Commentary)
 - [Avot de-Rabbi Natan 1 · Sefaria](https://www.sefaria.org/Avot_DeRabbi_Natan.1?lang=en)
 - [Esodo 19 · CEI 2008](https://www.bibbiaedu.it/CEI2008/at/Es/19/)
+- [Salmo 25 (24),4.10 · CEI 2008](https://www.bibbiaedu.it/CEI2008/at/Sal/25/)
 - [Giovanni 13 · CEI 2008](https://www.bibbiaedu.it/CEI2008/nt/Gv/13/)
 - [Giovanni 14 · CEI 2008](https://www.bibbiaedu.it/CEI2008/nt/Gv/14/)
 - [Giovanni 15 · CEI 2008](https://www.bibbiaedu.it/CEI2008/nt/Gv/15/)
+- [Gregorio Magno, Omelie su Ezechiele I, 7, 8, citato in Orientale lumen](https://www.vatican.va/content/john-paul-ii/la/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html)
 - [Luca 6,46-49 · CEI 2008](https://www.bibbiaedu.it/CEI2008/nt/Lc/6/)
 - [Benedetto XVI, udienza su san Francesco del 27 gennaio 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/01/27/0056/00120.html)
 - [Le chiese riparate da Francesco · Ministero della Cultura](https://sabu.cultura.gov.it/fileadmin/user_upload/Francesco_d_Assisi_nel_DOCUFILM.pdf#page=9)

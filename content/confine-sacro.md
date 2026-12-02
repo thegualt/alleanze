@@ -7,3 +7,5 @@ Es 19,10-15 associa la preparazione del popolo al limite tracciato attorno al mo
 Che cosa cambia se ascoltiamo il limite come parte della chiamata?
 
 [[fonti|Fonte biblica]]
+
+Continua con [[accettare-il-confine|Cosa accade a chi accetta il confine e chi non lo accetta]].

@@ -3,6 +3,7 @@ title: Percorsi
 ---
 ## Alleanza del Sinai
 
-- [[confine-sacro|Il recinto e il confine sacro]]
+1. [[confine-sacro|Il recinto e il confine sacro]]
+2. [[accettare-il-confine|Cosa accade a chi accetta il confine e chi non lo accetta]]
 
 Consulta le [[fonti|fonti]] o torna all’[[index|indice]].

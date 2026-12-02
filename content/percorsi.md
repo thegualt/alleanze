@@ -1,6 +1,8 @@
 ---
 title: Percorsi
 ---
-I percorsi di lettura saranno disponibili dopo la revisione dei testi.
+## Alleanza del Sinai
 
-Consulta l’[[index|indice]] e la pagina delle [[fonti|fonti]].
+- [[confine-sacro|Il recinto e il confine sacro]]
+
+Consulta le [[fonti|fonti]] o torna all’[[index|indice]].

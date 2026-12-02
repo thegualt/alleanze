@@ -12,3 +12,5 @@ Rashi, commentando Es 19,12, immagina che il confine stesso parli a chi gli si a
 - [Rashi su Esodo 19,12, Sefaria](https://www.sefaria.org/Rashi_on_Exodus.19.12)
 
 [[confine-sacro|Il recinto e il confine sacro]]
+
+Continua con [[timore|Dalla paura al timore di Dio]].

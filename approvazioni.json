@@ -8,15 +8,19 @@
     "riferimento": "Navigazione tecnica iniziale"
   },
   "percorsi.md": {
-    "sha256": "d785d1484398116498624e147e632c6c8b05ead43d8a5013a62bc1f62abcbdf7",
-    "riferimento": "Collegamento alla seconda scheda, 2 dicembre 2026"
+    "sha256": "90a00de8080e7893802081fee3822ecd99031f6fa7677ec09d31ca9004cbd1c8",
+    "riferimento": "Collegamento alla terza scheda, 2 dicembre 2026"
   },
   "confine-sacro.md": {
     "sha256": "029abb816b37e9b67534b2687cafa7b9093bf6abc3c9867e331c01ff9fa9ed5f",
     "riferimento": "Collegamento alla seconda scheda, 2 dicembre 2026"
   },
   "accettare-il-confine.md": {
-    "sha256": "bd436fd7507217075d35ba6cfaef46b7aece6dc65b67e8bd146580c5435ccc87",
-    "riferimento": "Autorizzazione in chat per la seconda scheda, 2 dicembre 2026"
+    "sha256": "e12a49b94add11be803478d4ec0284818a114f504e6eac9287ea04428b19443e",
+    "riferimento": "Collegamento alla terza scheda, 2 dicembre 2026"
+  },
+  "timore.md": {
+    "sha256": "22f8094781d7c61c25edda34993f66a13a84b8128d5257ad7bfb926f2c9860f8",
+    "riferimento": "Approvazione in chat della terza scheda, 2 dicembre 2026"
   }
 }

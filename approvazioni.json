@@ -8,8 +8,8 @@
     "riferimento": "Mappa di navigazione richiesta in chat, 2 dicembre 2026"
   },
   "percorsi.md": {
-    "sha256": "74349cb0107311e68fd0d992f42e9de67cd32157bf7ef7fdb3a417e5720c2130",
-    "riferimento": "Mappa di navigazione richiesta in chat, 2 dicembre 2026"
+    "sha256": "ff719f0da9a50f3083c87679c61a604ef64f6655f65fdc831808f3b5d023be43",
+    "riferimento": "Navigazione della scheda approvata, 2 dicembre 2026"
   },
   "confine-sacro.md": {
     "sha256": "029abb816b37e9b67534b2687cafa7b9093bf6abc3c9867e331c01ff9fa9ed5f",
@@ -24,7 +24,11 @@
     "riferimento": "Approvazione in chat della terza scheda, 2 dicembre 2026"
   },
   "mappa.md": {
-    "sha256": "81a560bd1642757e1416a0fac3e59686fbf35c22a913607bfe716487c376f3a4",
-    "riferimento": "Mappa di navigazione richiesta in chat, 2 dicembre 2026"
+    "sha256": "37c628b4d000f63bcedef1112b3675e57d4817a53b0fceb99a83218b6eb97726",
+    "riferimento": "Navigazione della scheda approvata, 2 dicembre 2026"
+  },
+  "la-bellezza-di-un-popolo.md": {
+    "sha256": "2232543df3b3654c2b7f4ca876d855b3ff53ddd6e3e4bf96285722a4434349bf",
+    "riferimento": "Approvazione in chat per La bellezza di un popolo, 2 dicembre 2026"
   }
 }
